@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio — Mypuza</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="brand">Mypuza</div>
+        <div class="search">
+            <input id="searchInput" placeholder="Search projects, tags..." />
+        </div>
+        <div class="actions">
+            <button id="themeToggle">Toggle Theme</button>
+        </div>
+    </header>
+
+    <main class="layout">
+        <aside class="sidebar">
+            <div class="profile">
+                <div class="avatar">KF</div>
+                <h2>Kalisa Felix</h2>
+                <p class="headline">Frontend Engineer • Portfolio</p>
+                <nav class="meta">
+                    <div>Projects <strong>8</strong></div>
+                    <div>Followers <strong>68</strong></div>
+                </nav>
+            </div>
+
+            <section class="links">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </section>
+        </aside>
+
+        <section class="content" id="projects">
+            <h1>Featured Projects</h1>
+            <div id="cards" class="cards"></div>
+        </section>
+
+        <aside class="rightpanel">
+            <div class="card small">
+                <h3>Quick Bio</h3>
+                <p>Frontend developer focused on accessible, responsive UIs.</p>
+            </div>
+            <div class="card small" id="selectedDetail">
+                <h3>Project Details</h3>
+                <p>Select a project to view details.</p>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">© <span id="year"></span> Kalisa Felix — Portfolio</footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

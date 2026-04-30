@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Media — My Site</title>
+    <style>
+        <!-- no CSS -->
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Media Gallery</h1>
+        <nav><a href="index.html">Home</a> | <a href="about.html">About</a></nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Image gallery</h2>
+            <figure>
+                <picture>
+                    <source srcset="../media/photo.webp" type="image/webp">
+                    <img src="../media/photo.jpg" alt="Sample photo">
+                </picture>
+                <figcaption>Sample photo with picture/source fallback.</figcaption>
+            </figure>
+
+            <h2>Audio</h2>
+            <audio controls>
+        <source src="../media/audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+
+            <h2>Video</h2>
+            <figure>
+                <video controls width="480">
+          <source src="../media/sample.mp4" type="video/mp4">
+          <track kind="subtitles" srclang="en" label="English subtitles">
+          Your browser does not support the video tag.
+        </video>
+                <figcaption>Intro video</figcaption>
+            </figure>
+
+            <h2>Canvas & Template</h2>
+            <canvas id="c" width="300" height="100">Canvas fallback text</canvas>
+            <template id="tpl">
+        <p>Template content (not shown until used by JS — kept as example)</p>
+      </template>
+
+            <h2>Image map</h2>
+            <img src="../media/map-placeholder.png" alt="map" usemap="#mymap">
+            <map name="mymap">
+        <area shape="rect" coords="0,0,50,50" href="#" alt="Area1">
+      </map>
+        </section>
+    </main>
+
+    <aside>
+        <details>
+            <summary>Media notes</summary>
+            <p>Media files are referenced from the ../media/ folder (placeholders).</p>
+        </details>
+    </aside>
+
+    <footer>
+        <p><small>Figures and captions demonstrate <figure>/<figcaption>.</small></p>
+    </footer>
+</body>
+
+</html>

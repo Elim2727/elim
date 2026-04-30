@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>myApp - Success</title>
+    <link rel="stylesheet" href="css/signin.css">
+</head>
+
+<body>
+    <header class="topbar">myApp - Success</header>
+
+    <main class="wrap">
+        <div class="card success-card">
+            <h2 id="welcome">Welcome!</h2>
+            <div class="emailbox" id="emailbox"></div>
+            <p class="muted">Help us in the journey of Trust</p>
+            <p class="muted">Check your email to Confirm your ownership</p>
+        </div>
+    </main>
+
+    <footer class="bottombar">Kigali, Rwanda</footer>
+
+    <script>
+        const params = new URLSearchParams(location.search)
+        const email = params.get('email') || ''
+        const name = email.split('@')[0] || ''
+        const displayName = name ? (name.charAt(0).toUpperCase() + name.slice(1)) : ''
+        document.getElementById('welcome').textContent = displayName ? `Welcome, ${displayName} !` : 'Welcome!'
+        document.getElementById('emailbox').textContent = email
+    </script>
+</body>
+
+</html>

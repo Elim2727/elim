@@ -1,0 +1,135 @@
+            :root {
+    --red: #e74c3c;
+    --blue: #2ea3e6;
+    --card: #ffffff;
+    --muted: #62737f;
+    --shadow: 0 6px 18px rgba(10, 20, 30, 0.12)
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: Inter, Segoe UI, system-ui, Arial;
+    background: #fff;
+    margin: 0;
+    color: #122
+}
+
+.topbar {
+    height: 36px;
+    background: var(--red);
+    color: #fff;
+    padding: 8px 16px;
+    font-weight: 600
+}
+
+.bottombar {
+    height: 36px;
+    background: var(--blue);
+    color: #fff;
+    padding: 8px 16px;
+    text-align: center;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0
+}
+
+.wrap {
+    min-height: calc(100vh - 36px - 36px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px
+}
+
+.card {
+    width: 360px;
+    background: var(--card);
+    border-radius: 6px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    border: 1px solid #eee
+}
+
+.card h2 {
+    text-align: center;
+    margin: 6px 0 14px 0;
+    color: #222
+}
+
+.field {
+    display: flex;
+    align-items: center;
+    .card {
+        width: 380px;
+        background: var(--card);
+        border-radius: 10px;
+        padding: 20px 26px 28px;
+        box-shadow: var(--shadow);
+        border: 1px solid #eee;
+        text-align: center .field .ico {
+            margin-right: 8px;
+            font-size: 16px;
+            opacity: 0.7
+        }
+        .field input {
+            border: 0;
+            outline: none;
+            font-size: 14px;
+            flex: 1
+        }
+        .field .eye {
+            background: transparent;
+            border: 0;
+            cursor: pointer;
+            padding: 4px;
+            font-size: 16px
+        }
+        .check {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 14px;
+            color: var(--muted);
+            font-size: 14px
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            border-radius: 20px;
+            border: 0;
+            cursor: pointer
+        }
+        .btn.primary {
+            background: var(--blue);
+            color: #fff;
+            font-weight: 600
+        }
+        .muted {
+            color: var(--muted);
+            text-align: center
+        }
+        .success-card {
+            width: 360px;
+            text-align: center;
+            padding: 36px
+        }
+        .emailbox {
+            margin: 18px auto;
+            .btn.primary {
+                background: var(--blue);
+                color: #fff;
+                font-weight: 600;
+                box-shadow: 0 4px 8px rgba(46, 163, 230, 0.22) background: #f7fbfd;
+                color: #0b3e52
+            }
+            @media (max-width:480px) {
+                .card,
+                .success-card {
+                    width: 92%
+                }
+            }

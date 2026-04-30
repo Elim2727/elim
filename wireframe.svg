@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#0f1720" rx="12"/>
+  <g fill="#0b2630" stroke="#163843" stroke-width="2">
+    <rect x="24" y="24" width="1152" height="64" rx="6"/>
+    <rect x="24" y="104" width="260" height="540" rx="8"/>
+    <rect x="304" y="104" width="576" height="540" rx="8"/>
+    <rect x="896" y="104" width="280" height="540" rx="8"/>
+  </g>
+  <g fill="#ffffff" font-family="Arial" font-size="14" opacity="0.85">
+    <text x="40" y="148">Profile</text>
+    <text x="320" y="148">Projects / Feed</text>
+    <text x="912" y="148">Details</text>
+  </g>
+</svg>
